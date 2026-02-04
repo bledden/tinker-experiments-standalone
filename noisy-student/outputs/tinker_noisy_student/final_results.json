@@ -1,0 +1,60 @@
+{
+  "experiment": "noisy_student_tinker",
+  "timestamp": "2025-12-19T18:18:32.006319",
+  "n_seeds": 3,
+  "max_steps": 50,
+  "noise_enabled": true,
+  "n_prompts": 30,
+  "conditions": {
+    "with_noise": {
+      "final_losses": [
+        117.59716796875,
+        125.21870422363281,
+        122.77142333984375
+      ],
+      "avg_losses": [
+        508.5183990478516,
+        514.2082532246908,
+        509.95064646402994
+      ],
+      "statistics": {
+        "mean": 121.86243184407552,
+        "std": 3.891227682320517,
+        "n": 3,
+        "ci_lower": 112.19608641353608,
+        "ci_upper": 131.52877727461495,
+        "ci_level": 0.95
+      }
+    },
+    "without_noise": {
+      "final_losses": [
+        118.13947296142578,
+        113.60128784179688,
+        114.41422271728516
+      ],
+      "avg_losses": [
+        506.2748263041178,
+        504.76449559529624,
+        504.1971529642741
+      ],
+      "statistics": {
+        "mean": 115.38499450683594,
+        "std": 2.4198304580168477,
+        "n": 3,
+        "ci_lower": 109.37380241010871,
+        "ci_upper": 121.39618660356317,
+        "ci_level": 0.95
+      }
+    }
+  },
+  "comparison": {
+    "test_name": "Independent t-test",
+    "statistic": 2.4484025375980396,
+    "p_value": 0.07056656494339132,
+    "effect_size": 1.599289840546854,
+    "effect_size_name": "Hedges' g",
+    "significant": 0.0,
+    "alpha": 0.05,
+    "interpretation": "large"
+  }
+}

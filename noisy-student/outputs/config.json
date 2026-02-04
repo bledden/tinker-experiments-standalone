@@ -1,0 +1,19 @@
+{
+  "experiment_name": "noisy_student_llm",
+  "task_type": "code_generation",
+  "labeled_data_path": null,
+  "unlabeled_data_path": null,
+  "test_data_path": null,
+  "num_unlabeled_samples": 10000,
+  "teacher": "TeacherConfig(model_ids=['meta-llama/Llama-3.1-8B-Instruct', 'meta-llama/Llama-3.3-70B-Instruct'], temperature=0.7, num_samples_per_teacher=2, consensus_threshold=0.25, use_tinker_api=False, tinker_api_url='https://api.tinker.computer/v1', pseudo_label_method=<PseudoLabelMethod.CONSENSUS_VOTING: 'consensus_voting'>, max_refinement_cycles=2, anonymize_for_ranking=True)",
+  "noise": "NoiseConfig(noise_types=[<NoiseType.DROPOUT: 'dropout'>, <NoiseType.INPUT_DROPOUT: 'input_dropout'>], dropout_rate=0.1, input_dropout_rate=0.1, label_smoothing=0.1, gaussian_std=0.1, apply_to_embeddings=True)",
+  "student": "StudentConfig(model_name='TinyLlama/TinyLlama-1.1B-Chat-v1.0', learning_rate=2e-05, batch_size=8, num_epochs=3, warmup_ratio=0.1, weight_decay=0.01, max_length=512, gradient_accumulation_steps=4, use_lora=True, lora_r=16, lora_alpha=32, lora_dropout=0.05)",
+  "iteration": "IterationConfig(num_iterations=3, student_becomes_teacher=True, increase_data_each_iteration=True, data_multiplier=1.5, filter_by_confidence=True, min_confidence=0.8)",
+  "output_dir": "./outputs",
+  "save_checkpoints": true,
+  "log_to_wandb": false,
+  "wandb_project": "noisy-student-llm",
+  "use_gpu_cluster": false,
+  "gpu_type": "gpu-a100-80gb",
+  "seed": 42
+}

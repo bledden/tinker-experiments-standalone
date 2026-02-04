@@ -1,0 +1,26 @@
+{
+  "experiment": "noisy_student_tinker",
+  "timestamp": "2025-12-19T18:35:54.917657",
+  "n_seeds": 10,
+  "max_steps": 50,
+  "noise_enabled": true,
+  "n_prompts": 50,
+  "conditions": {
+    "with_noise": {
+      "final_losses": [
+        5.409846305847168
+      ],
+      "avg_losses": [
+        277.5871101379395
+      ]
+    },
+    "without_noise": {
+      "final_losses": [
+        5.404794692993164
+      ],
+      "avg_losses": [
+        276.94028604507446
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "iteration": 2,
+  "train_metrics": {
+    "train_steps": 200,
+    "stopped_early": false,
+    "best_eval_this_run": 0.94,
+    "pass@1": 0.94,
+    "correct": 47,
+    "total": 50
+  },
+  "test_metrics": {
+    "pass@1": 0.92,
+    "correct": 92,
+    "total": 100
+  },
+  "pseudo_label_stats": {
+    "labeled": 0,
+    "skipped_low_confidence": 0
+  },
+  "combined_data_size": 523
+}

@@ -1,0 +1,339 @@
+{
+  "config": {
+    "labeled_conditions": [
+      10,
+      20,
+      50,
+      100,
+      164
+    ],
+    "n_unlabeled": 5000,
+    "n_seeds": 5,
+    "start_seed": 42,
+    "n_iterations": 3,
+    "steps": 200,
+    "started_at": "2026-01-30T09:04:58.368417"
+  },
+  "per_condition": {
+    "10": [
+      {
+        "config": {
+          "model_name": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+          "lora_rank": 32,
+          "learning_rate": 5e-06,
+          "n_iterations": 3,
+          "steps_per_iteration": 200,
+          "n_consensus_samples": 8,
+          "min_confidence": 0.125,
+          "task_type": "math",
+          "max_labeled": 10,
+          "max_unlabeled": 5000,
+          "assess_every_iteration": true,
+          "experiment_name": "scarcity_L10_seed42",
+          "seed": 42,
+          "output_dir": "./outputs/scarcity_experiment/L10/seed_42"
+        },
+        "iterations": [
+          {
+            "iteration": 0,
+            "train_metrics": {
+              "train_steps": 200,
+              "stopped_early": false,
+              "best_eval_this_run": 0.9,
+              "pass@1": 0.86,
+              "correct": 43,
+              "total": 50
+            },
+            "test_metrics": {
+              "pass@1": 0.87,
+              "correct": 87,
+              "total": 100
+            },
+            "pseudo_label_stats": {
+              "total": 5000,
+              "labeled": 4685,
+              "skipped_low_confidence": 315,
+              "skipped_timeout": 0,
+              "avg_confidence": 0.9318303094983992
+            },
+            "combined_data_size": 10
+          },
+          {
+            "iteration": 1,
+            "train_metrics": {
+              "train_steps": 200,
+              "stopped_early": false,
+              "best_eval_this_run": 0.94,
+              "pass@1": 0.96,
+              "correct": 48,
+              "total": 50
+            },
+            "test_metrics": {
+              "pass@1": 0.9,
+              "correct": 90,
+              "total": 100
+            },
+            "pseudo_label_stats": {
+              "total": 5000,
+              "labeled": 4714,
+              "skipped_low_confidence": 286,
+              "skipped_timeout": 0,
+              "avg_confidence": 0.9412918964785745
+            },
+            "combined_data_size": 4695
+          },
+          {
+            "iteration": 2,
+            "train_metrics": {
+              "train_steps": 151,
+              "stopped_early": true,
+              "best_eval_this_run": 0.96,
+              "pass@1": 0.94,
+              "correct": 47,
+              "total": 50
+            },
+            "test_metrics": {
+              "pass@1": 0.92,
+              "correct": 92,
+              "total": 100
+            },
+            "pseudo_label_stats": {
+              "labeled": 0,
+              "skipped_low_confidence": 0
+            },
+            "combined_data_size": 4724
+          }
+        ],
+        "summary": {
+          "initial_pass@1": 0.87,
+          "final_pass@1": 0.92,
+          "improvement": 0.050000000000000044,
+          "relative_improvement": 0.05747126436781615,
+          "total_pseudo_labels": 9399
+        },
+        "condition": {
+          "n_labeled": 10,
+          "n_unlabeled": 5000,
+          "data_ratio": 500.0,
+          "seed": 42
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 10,
+          "seed": 43
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 10,
+          "seed": 44
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 10,
+          "seed": 45
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 10,
+          "seed": 46
+        }
+      }
+    ],
+    "20": [
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 20,
+          "seed": 42
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 20,
+          "seed": 43
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 20,
+          "seed": 44
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 20,
+          "seed": 45
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 20,
+          "seed": 46
+        }
+      }
+    ],
+    "50": [
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 50,
+          "seed": 42
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 50,
+          "seed": 43
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 50,
+          "seed": 44
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 50,
+          "seed": 45
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 50,
+          "seed": 46
+        }
+      }
+    ],
+    "100": [
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 100,
+          "seed": 42
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 100,
+          "seed": 43
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 100,
+          "seed": 44
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 100,
+          "seed": 45
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 100,
+          "seed": 46
+        }
+      }
+    ],
+    "164": [
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 164,
+          "seed": 42
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 164,
+          "seed": 43
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 164,
+          "seed": 44
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 164,
+          "seed": 45
+        }
+      },
+      {
+        "error": "Error code: 402 - {'detail': 'Access for blake@facilitair.ai_default_org is blocked due to billing status. Please add payment at https://tinker-console.thinkingmachines.ai/billing/balance.'}",
+        "condition": {
+          "n_labeled": 164,
+          "seed": 46
+        }
+      }
+    ]
+  },
+  "aggregate": {
+    "10": {
+      "n_successful_runs": 1,
+      "initial": {
+        "mean": 0.87,
+        "std": 0.0,
+        "min": 0.87,
+        "max": 0.87
+      },
+      "final": {
+        "mean": 0.92,
+        "std": 0.0,
+        "min": 0.92,
+        "max": 0.92
+      },
+      "improvement": {
+        "mean": 0.050000000000000044,
+        "std": 0.0,
+        "min": 0.050000000000000044,
+        "max": 0.050000000000000044,
+        "all_positive": true
+      },
+      "relative_improvement": {
+        "mean": 0.05747126436781615
+      }
+    },
+    "20": {
+      "error": "No successful runs"
+    },
+    "50": {
+      "error": "No successful runs"
+    },
+    "100": {
+      "error": "No successful runs"
+    },
+    "164": {
+      "error": "No successful runs"
+    }
+  },
+  "completed_at": "2026-02-04T02:59:11.704065"
+}

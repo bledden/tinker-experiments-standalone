@@ -1,0 +1,17 @@
+{
+  "consensus_voting": {
+    "num_labels": 3,
+    "avg_confidence": 0.12374062592566676,
+    "avg_agreement": 0.6666666666666666
+  },
+  "llm_as_judge": {
+    "num_labels": 3,
+    "avg_confidence": 0.75,
+    "avg_agreement": 1.0
+  },
+  "sequential_council": {
+    "num_labels": 3,
+    "avg_confidence": 0.8888888888888888,
+    "avg_agreement": 0.8333333333333334
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "config": {
+    "model_name": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "lora_rank": 32,
+    "learning_rate": 5e-06,
+    "n_iterations": 3,
+    "steps_per_iteration": 200,
+    "n_consensus_samples": 8,
+    "min_confidence": 0.125,
+    "task_type": "math",
+    "max_labeled": 164,
+    "max_unlabeled": 374,
+    "assess_every_iteration": true,
+    "experiment_name": "noisy_student_math_seed48",
+    "seed": 48,
+    "output_dir": "./outputs/noisy_student_math/seed_48"
+  },
+  "iterations": [
+    {
+      "iteration": 0,
+      "train_metrics": {
+        "train_steps": 151,
+        "stopped_early": true,
+        "best_eval_this_run": 0.88,
+        "pass@1": 0.84,
+        "correct": 42,
+        "total": 50
+      },
+      "test_metrics": {
+        "pass@1": 0.86,
+        "correct": 86,
+        "total": 100
+      },
+      "pseudo_label_stats": {
+        "total": 374,
+        "labeled": 349,
+        "skipped_low_confidence": 25,
+        "avg_confidence": 0.9265759312320917
+      },
+      "combined_data_size": 164
+    },
+    {
+      "iteration": 1,
+      "train_metrics": {
+        "train_steps": 200,
+        "stopped_early": false,
+        "best_eval_this_run": 0.94,
+        "pass@1": 0.86,
+        "correct": 43,
+        "total": 50
+      },
+      "test_metrics": {
+        "pass@1": 0.86,
+        "correct": 86,
+        "total": 100
+      },
+      "pseudo_label_stats": {
+        "total": 374,
+        "labeled": 350,
+        "skipped_low_confidence": 24,
+        "avg_confidence": 0.9385714285714286
+      },
+      "combined_data_size": 513
+    },
+    {
+      "iteration": 2,
+      "train_metrics": {
+        "train_steps": 200,
+        "stopped_early": false,
+        "best_eval_this_run": 0.92,
+        "pass@1": 0.94,
+        "correct": 47,
+        "total": 50
+      },
+      "test_metrics": {
+        "pass@1": 0.92,
+        "correct": 92,
+        "total": 100
+      },
+      "pseudo_label_stats": {
+        "labeled": 0,
+        "skipped_low_confidence": 0
+      },
+      "combined_data_size": 514
+    }
+  ],
+  "summary": {
+    "initial_pass@1": 0.86,
+    "final_pass@1": 0.92,
+    "improvement": 0.06000000000000005,
+    "relative_improvement": 0.06976744186046518,
+    "total_pseudo_labels": 699
+  }
+}

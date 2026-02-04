@@ -1,0 +1,16 @@
+{
+  "model_name": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+  "lora_rank": 32,
+  "learning_rate": 5e-06,
+  "n_iterations": 3,
+  "steps_per_iteration": 200,
+  "n_consensus_samples": 8,
+  "min_confidence": 0.125,
+  "task_type": "code",
+  "max_labeled": 164,
+  "max_unlabeled": 374,
+  "assess_every_iteration": true,
+  "experiment_name": "noisy_student_v2",
+  "seed": 44,
+  "output_dir": "./outputs/noisy_student_v2"
+}
